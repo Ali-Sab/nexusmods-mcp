@@ -1,6 +1,6 @@
 # Nexus Mods MCP
 
-Сервер [Model Context Protocol](https://modelcontextprotocol.io/) для [Nexus Mods](https://www.nexusmods.com/): REST v1 (игры, моды, файлы, changelog, ленты, отслеживаемые моды, лимиты) и GraphQL v2 (поиск с фильтрами, `mod.modRequirements`, расширенная карточка `mod`). Реализация на Go: [`github.com/modelcontextprotocol/go-sdk`](https://github.com/modelcontextprotocol/go-sdk) v1.2.0 (см. `go.mod`). Имя и версия сервера в протоколе: `nexusmods-mcp` / `0.1.0` — [`cmd/server/main.go`](../cmd/server/main.go).
+Сервер [Model Context Protocol](https://modelcontextprotocol.io/) для [Nexus Mods](https://www.nexusmods.com/): REST v1 (игры, моды, файлы, changelog, ленты, отслеживаемые моды, лимиты) и GraphQL v2 (поиск с фильтрами, `mod.modRequirements`, расширенная карточка `mod`). Реализация на Go: [`github.com/modelcontextprotocol/go-sdk`](https://github.com/modelcontextprotocol/go-sdk) v1.9.1 (см. `go.mod`). Имя и версия сервера в протоколе: `nexusmods-mcp` / `0.1.0` — [`cmd/server/main.go`](../cmd/server/main.go).
 
 Имена и аргументы tools: [`internal/toolreg/register.go`](../internal/toolreg/register.go). HTTP-клиент Nexus: [`internal/nexus/client.go`](../internal/nexus/client.go).
 
